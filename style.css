@@ -1,0 +1,287 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+}
+
+body,html{
+  width: 100%;
+  height: 100%;
+}
+
+main{
+   width: 100%;
+  height: 100%;
+  background-color:#FBFBFB;
+  padding:  0 30px;
+}
+/* Section-1 Start */
+
+#section-1{
+   width: 100%;
+  height: 100%;
+  font-family: Arial, Helvetica, sans-serif;
+  
+}
+/* Navbar Start */
+nav{
+    width: 100%;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+nav .header{
+
+   display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.header i{
+  font-size: 28px;
+}
+.header h1{
+  font-size: 30px;
+}
+
+.links{
+ display: flex;
+ gap: 10px;
+ width: 60%;
+ justify-content: center;
+ 
+}
+
+.links a{
+  text-decoration: none;
+  color: #000;
+  font-size: 15px;
+  font-family:Arial, Helvetica, sans-serif;
+  font-weight: 500;
+}
+.btn{
+  display: flex;
+ gap: 10px;
+}
+
+.btn button{
+ padding: 10px 20px;
+ border: none;
+ border-radius: 20px;
+}
+
+.btn button:nth-child(2){
+  background-color: #000;
+  color:white;
+}
+
+/* Navbar End */
+
+
+/* Hero Start */
+.hero-div{
+  width: 100%;
+  height: calc(100% - 60px);
+  background-color:rgba(238, 238, 238, 0.662);
+  border-radius: 20px;
+  display: flex;
+  overflow: hidden;
+  padding:25px 40px;
+}
+
+/* Left Side Start */
+.hero-div .left-div{
+  width: 50%;
+  height: 100%;
+  display: flex;
+  flex-direction:column;
+  justify-content: space-evenly;
+  
+}
+ .left-div .rating { 
+  padding:  5px 20px;
+display:flex;
+background:white;
+width:fit-content;
+border-radius: 50px;
+gap: 5px;
+align-items: center;
+}
+
+.rating i{
+  font-size: 15px;
+}
+.rating-text h3{
+  font-size: 15px;
+}
+.rating-text span{
+  font-size: 12px;
+  opacity: 0.4;
+}
+
+.left-div h1{
+  font-size: 70px;
+  line-height: 1.2;
+ 
+}
+
+.left-div p{
+  font-size: 15px;
+  opacity: 0.4;
+  width: 95%;
+  
+}
+/* left side button */
+
+.left-div .btn button{
+  padding: 15px 30px;
+  border-radius: 50px;
+  font-size: 15px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.btn button:nth-child(1){
+   background-color: #dadada;
+}
+.btn #arrow-left{
+ width: 20px;
+ height: 20px;
+ background-color:white;
+ border-radius: 50%;
+ color: black;
+ 
+}
+
+/* Left Logos */
+
+.left-div .logos img {
+  height: 30px;
+}
+
+
+.left-div .logos{
+  display: flex;
+justify-content: space-around;
+ margin-top: 10px;
+}
+
+/* Left Side End */
+
+/* Right Side Start */
+.hero-div .right-div{
+   width: 50%;
+  height: 100%;
+  
+}
+
+.right-div .imageDiv{
+   width: 100%;
+  height: 100%;
+  border-radius: 5%;
+  overflow: hidden;
+}
+
+.right-div img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Section-1 End */
+
+/* Section-2 Start */
+
+#section-2{
+    width: 100%;
+  height: 100%;
+  font-family: Arial, Helvetica, sans-serif;
+   padding:25px 0px;
+}
+
+.marquee-div{
+   width: 100%;
+   height: 50%;
+ display: flex;
+ gap: 20px;
+}
+
+.card{
+  width: 25%;
+     height: 250px;
+     background-color:rgba(238, 238, 238, 0.662);
+     border-radius: 10px;
+     padding: 5px 10px;
+}
+.card .marquee-img-div {
+    width: 100%;
+    height: 90%;
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQKYoEuHHAZrjUYJg1G2dvWNl7g2U4XDIUQZUeBt203gOkiLk5UHJ1YP4F&s=10');
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    border-radius: 10px;
+    display: flex;
+    justify-content: end;
+    padding: 15px 30px;
+}
+.card:nth-child(2) .marquee-img-div{
+  background-image: url('https://images.unsplash.com/photo-1783667711521-aaf123ca2f55?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D');
+}
+.card:nth-child(4) .marquee-img-div{
+  background-image: url('https://images.pexels.com/photos/40495041/pexels-photo-40495041/free-photo-of-elegant-hotel-reception-desk-with-staff.jpeg?cs=tinysrgb&dpr=1&w=500');
+}
+.marquee-img-div i{
+width: 30px;
+height: 30px;
+border-radius: 50%;
+background-color: white;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+.card .marquee-text{
+  display:flex;
+  margin-top: 10px;
+  justify-content: space-between;
+}
+.marquee-text h4{
+font-size: 10px;
+text-transform: uppercase;
+font-weight: 600;
+}
+
+.marquee-text p{
+font-size: 10px;
+text-transform: uppercase;
+opacity: 0.5;
+}
+
+.card:nth-child(3){
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 15px 15px;
+  font-size: small;
+  line-height: 1.5;
+
+}
+.explore-more{
+  display: flex;
+  gap: 10px;
+}
+
+.explore-more i{
+   width: 20px;
+ height: 20px;
+ background-color:black;
+ border-radius: 50%;
+ color: white;
+
+  display: flex;
+    align-items: center;
+    justify-content: center;
+}
